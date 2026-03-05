@@ -1,0 +1,22 @@
+{
+  "name": "bathroom-dj",
+  "version": "1.0.0",
+  "description": "AI-powered bathroom radio DJ agent",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "bun dist/index.js",
+    "dev": "bun src/index.ts",
+    "console": "bun src/console.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@slack/bolt": "^4.1.0",
+    "sonos": "^1.15.0-alpha.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.7.0"
+  }
+}
